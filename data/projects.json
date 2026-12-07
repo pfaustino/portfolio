@@ -8,6 +8,25 @@
   },
   "projects": [
     {
+      "id": "tinnitus",
+      "name": "Notch",
+      "tagline": "Match a ring, then filter Windows audio",
+      "description": "Find a ringing pitch by ear, then play any Windows app through a virtual device with that range removed. The match stays in the browser. The filter runs locally through a VB-Audio cable and turns itself off after 15 minutes.",
+      "category": "app",
+      "status": "active",
+      "featured": true,
+      "stack": ["TypeScript", "Vite", "Python", "Web Audio"],
+      "topics": ["audio", "tinnitus", "windows", "wasapi"],
+      "updated": "2026-12-07",
+      "devPort": 5173,
+      "links": {
+        "github": "https://github.com/pfaustino/tinnitus",
+        "githubPages": null,
+        "itch": null,
+        "vercel": null
+      }
+    },
+    {
       "id": "world-of-wardom",
       "name": "World of Wardom",
       "readmeBranch": "master",
