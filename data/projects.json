@@ -8,6 +8,25 @@
   },
   "projects": [
     {
+      "id": "hydrofoil",
+      "name": "Hydrofoil",
+      "tagline": "Pump a foil board across open water",
+      "description": "Ride a hydrofoil on a Gerstner swell. Pump the board down and the wing turns that stroke into speed. Sail, wing, or nothing — then tack, jump, and tag the buoys.",
+      "category": "game",
+      "status": "active",
+      "featured": true,
+      "stack": ["JavaScript", "Vite", "Three.js"],
+      "topics": ["hydrofoil", "browser-game", "threejs", "sailing"],
+      "updated": "2026-12-12",
+      "devPort": 5173,
+      "links": {
+        "github": "https://github.com/pfaustino/hydrofoil",
+        "githubPages": "https://pfaustino.github.io/hydrofoil/",
+        "itch": null,
+        "vercel": null
+      }
+    },
+    {
       "id": "tinnitus",
       "name": "Notch",
       "tagline": "Match a ring, then filter Windows audio",
