@@ -8,6 +8,25 @@
   },
   "projects": [
     {
+      "id": "trixslots2",
+      "name": "Trix Slots 2",
+      "tagline": "3D casino slots with payline wins",
+      "description": "Play a high-limit slot machine on a casino floor. Five reels, nine paylines, wilds, scatters, and free spins, with a win panel that names the faces that paid.",
+      "category": "game",
+      "status": "active",
+      "featured": true,
+      "stack": ["JavaScript", "Vite", "Three.js"],
+      "topics": ["slots", "casino", "browser-game", "threejs"],
+      "updated": "2026-12-22",
+      "devPort": 5173,
+      "links": {
+        "github": "https://github.com/pfaustino/trixslots2",
+        "githubPages": "https://pfaustino.github.io/trixslots2/",
+        "itch": null,
+        "vercel": null
+      }
+    },
+    {
       "id": "hydrofoil",
       "name": "Hydrofoil",
       "tagline": "Pump a foil board across open water",
